@@ -1,0 +1,50 @@
+\section{Arquitectura del Sistema Propuesto}
+
+\subsection{4.1 Componentes del Transmisor y Receptor}
+
+Resulta revelador observar cómo una arquitectura efectiva de Transmisión Inalámbrica Orbital debe priorizar la compatibilidad con plataformas existentes en lugar de imponer rediseños completos. El transmisor propuesto se basa en un array phased flexible de alta ganancia, capaz de generar haces coherentes tanto en banda de microondas como en modo híbrido. Cada elemento incorpora amplificadores de potencia de bajo consumo y módulos de control de fase digitales, inspirados en diseños probados para CubeSats \cite{Gok2023}.
+
+En el lado receptor, la integración con paneles solares existentes constituye uno de los aspectos más prácticos del diseño. En vez de añadir superficies dedicadas, se propone el uso de celdas fotovoltaicas multijuntura optimizadas que funcionan simultáneamente como recolectores de energía solar y receptores de haz inalámbrico. Esta aproximación dual minimiza la masa adicional y simplifica la integración en buses satelitales convencionales. 
+
+El sistema incluye además un módulo de acondicionamiento de potencia (DC-DC) con alta eficiencia de conversión y baterías tampón de litio para gestionar fluctuaciones durante las sesiones de recarga. En muchos casos estudiados, esta modularidad tiende a reducir significativamente los costos de implementación.
+
+\subsection{4.2 Mecanismos de Alineación y Tracking}
+
+Uno de los desafíos persistentes que surge al analizar sistemas de beaming orbital radica en mantener la alineación precisa entre plataformas en movimiento relativo. El mecanismo propuesto combina sensores ópticos de bajo consumo con retroreflectores pasivos y un algoritmo de predicción de órbita basado en datos GPS y TLE. 
+
+Particularmente llamativo es el hecho de que el diseño permite beaming hacia paneles solares existentes sin necesidad de modificaciones estructurales significativas en el receptor \cite{StarCatcher2025}. El transmisor emplea un sistema de adquisición inicial amplio que, una vez establecido el enlace, pasa a modo fine-tracking con precisión sub-microrradiana. 
+
+Esta transición dinámica entre modos asegura robustez incluso en condiciones de eclipse parcial o vibraciones. No obstante, cabe matizar que el consumo energético del subsistema de tracking debe optimizarse cuidadosamente para no comprometer la ganancia neta de la recarga.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig4.png}
+\caption{Esquema arquitectónico general del sistema de Transmisión Inalámbrica Orbital propuesto, mostrando bloques funcionales del transmisor, receptor y enlace de control.}
+\label{fig:arquitectura_tio}
+\end{figure}
+
+La Tabla 3 detalla las especificaciones de potencia objetivo para diferentes configuraciones operativas.
+
+\begin{table}[h]
+\centering
+\caption{Especificaciones de potencia del sistema TIO propuesto}
+\label{tab:especificaciones_potencia}
+\begin{tabular}{lccc}
+\hline
+Parámetro & Transmisor & Receptor & Unidad \\
+\hline
+Potencia transmitida & 50--500 & -- & W \\
+Eficiencia esperada & -- & 45--60 & \% \\
+Distancia operativa & 0.1--5 & -- & km \\
+Potencia neta recibida & -- & 20--250 & W \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{4.3 Escalabilidad para Redes Remotas}
+
+Lejos de limitarse a pares de satélites, la arquitectura está concebida para escalar hacia constelaciones completas. En escenarios remotos, donde las oportunidades de recarga solar son escasas o impredecibles, un satélite designado como ``tender'' puede servir de nodo central de energía, distribuyendo potencia a múltiples unidades cliente según demanda y prioridad.
+
+La modularidad de los componentes facilita el despliegue progresivo: nuevos satélites pueden incorporarse a la red de recarga con mínima reprogramación. Conceptos preliminares para CubeSats \cite{Gok2023} demuestran que esta aproximación es especialmente ventajosa en misiones de bajo costo y alta densidad. 
+
+Aunque el diseño presenta claras ventajas operativas, también impone requisitos de coordinación de red y protocolos de seguridad para evitar interferencias o beaming no autorizado. En conjunto, esta arquitectura apunta hacia un futuro donde las constelaciones espaciales operen como ecosistemas energéticos interdependientes, extendiendo drásticamente su vida útil y mejorando su resiliencia.

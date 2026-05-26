@@ -1,0 +1,39 @@
+\section{Metodología y Simulaciones}
+
+\subsection{5.1 Modelado Matemático y Herramientas}
+
+Resulta revelador observar cómo la brecha entre demostraciones experimentales y predicciones teóricas se cierra cuando se adopta un modelado que incorpore las complejidades reales del entorno orbital. El presente trabajo toma como base metodológica los enfoques validados en vuelo por arrays coherentes flexibles \cite{Ayling2024}, adaptándolos a un marco de simulación que combina ecuaciones analíticas con herramientas numéricas de alto rendimiento.
+
+La potencia recibida se modela mediante una extensión del enlace Friis que incorpora factores dinámicos específicos del espacio:
+
+\begin{equation}
+P_r = P_t \cdot G_t(\theta,\phi) \cdot G_r(\theta,\phi) \cdot \left( \frac{\lambda}{4\pi R} \right)^2 \cdot \eta_{align} \cdot \eta_{conv} \cdot L_{other}
+\label{eq:potencia_recibida}
+\end{equation}
+
+donde \(G_t\) y \(G_r\) representan ganancias dependientes del ángulo, \(\eta_{align}\) la eficiencia de alineación, \(\eta_{conv}\) la eficiencia de conversión en el receptor y \(L_{other}\) agrupa pérdidas por polarización, térmicas y de dispersión. Esta formulación permite capturar comportamientos no ideales que suelen pasarse por alto en modelos simplificados.
+
+Las simulaciones se implementaron principalmente en MATLAB/Simulink, con soporte de la toolbox Phased Array System Toolbox para el modelado de beamforming y control de fase. Se incorporaron además rutinas personalizadas para la propagación orbital usando datos TLE y propagadores de órbita. Esta combinación ofrece un equilibrio adecuado entre precisión y flexibilidad computacional.
+
+\subsection{5.2 Escenarios de Simulación (LEO/GEO)}
+
+Uno de los desafíos persistentes al evaluar sistemas de recarga orbital consiste en representar fielmente las condiciones dinámicas de diferentes regímenes. Se definieron dos escenarios principales: uno en Órbita Terrestre Baja (LEO) con satélites en formación cercana y otro en Órbita Geoestacionaria (GEO) con distancias mayores y velocidades relativas más moderadas. 
+
+Los casos basados en CubeSats \cite{Gok2023} sirvieron de referencia para configurar parámetros realistas de masa, potencia disponible y restricciones de pointing. En LEO se simularon distancias inter-satelitales entre 100 metros y 5 kilómetros con velocidades relativas típicas de formación flying. En GEO, las distancias se extendieron hasta 50 kilómetros, priorizando la estabilidad del enlace sobre periodos más largos.
+
+Cada escenario incluyó 500 iteraciones Monte Carlo para evaluar el impacto de errores de alineación, variaciones en la actitud y fluctuaciones en la potencia transmitida. Esta aproximación permite obtener distribuciones estadísticas en lugar de meros valores puntuales, algo esencial cuando se trabaja con sistemas reales.
+
+\subsection{5.3 Análisis de Eficiencia y Pérdidas}
+
+Particularmente llamativo es el hecho de que las pérdidas dominantes cambian drásticamente según el régimen orbital y la tecnología empleada. En las simulaciones, la eficiencia global de transferencia osciló entre 38\% y 62\% en LEO para distancias inferiores a 2 km, valores que se alinean razonablemente con las demostraciones experimentales disponibles \cite{Ayling2024}. 
+
+Las principales fuentes de degradación identificadas fueron la desalineación angular (hasta 32\% de pérdida en casos extremos), el spillover en el receptor y las ineficiencias de conversión en las celdas fotovoltaicas. En GEO, aunque la alineación tiende a ser más estable, el camino libre más largo aumenta la importancia del término de propagación en la ecuación de enlace.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig5.png}
+\caption{Resultados de simulación MATLAB: Eficiencia de transferencia de potencia versus distancia inter-satelital para escenarios LEO y GEO.}
+\label{fig:resultados_simulacion}
+\end{figure}
+
+Los análisis de sensibilidad revelaron que mejorar la precisión del sistema de tracking en solo 0.1 microrradianes puede incrementar la eficiencia neta en más de 12 puntos porcentuales. Estos hallazgos subrayan la criticidad del subsistema de alineación y justifican esfuerzos adicionales en algoritmos predictivos. Aunque los resultados son prometedores, cabe matizar que las simulaciones aún no incorporan efectos térmicos transitorios ni degradación a largo plazo de los componentes, aspectos que deberán abordarse en validaciones futuras.

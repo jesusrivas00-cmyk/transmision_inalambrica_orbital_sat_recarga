@@ -1,0 +1,26 @@
+{
+    "fig1.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas, sin sombras, sin gradientes, sin texto incrustado. Muestra dos satélites en órbita conectados por un haz de energía recto etiquetado conceptualmente como 'TIO Link', uno transmitiendo y otro recibiendo, con paneles solares y antenas phased array visibles, flechas indicando flujo de potencia, vista lateral orbital limpia y técnica."
+    },
+    "fig2.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y marcadores. Gráfico de línea de tiempo horizontal desde 1968 hasta 2025 mostrando hitos clave: SSP concepts (1970s), NASA studies (2008), Caltech MAPLE (2023), Ayling arrays (2024), Star Catcher beaming (2025). Ejes limpios, puntos marcados con círculos, líneas de conexión suaves, estilo técnico IEEE, sin texto incrustado dentro de elementos gráficos, leyendas externas conceptuales."
+    },
+    "fig3.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas. Diagrama claro de beamforming: array phased transmisor a la izquierda emitiendo múltiples señales con control de fase, frentes de onda planos o curvados convergiendo en un haz coherente hacia un receptor satelital a la derecha con array receptor, flechas indicando alineación dinámica y beam steering, vista lateral técnica limpia, sin texto incrustado."
+    },
+    "fig4.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas. Esquema arquitectónico completo: bloque transmisor a la izquierda con array phased, flechas de control de fase y haz de potencia dirigido hacia satélite receptor a la derecha con paneles solares integrados como receptor, bloques intermedios de tracking/ATP y módulo de control, flechas bidireccionales para enlace de datos, vista en bloques funcionales conectados, estilo diagrama de bloques técnico IEEE limpio, sin texto incrustado dentro de la imagen."
+    },
+    "fig5.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y ejes. Gráfico MATLAB-style con dos curvas: eficiencia (%) versus distancia (km) para LEO (curva superior azul) y GEO (curva inferior gris), ejes claramente marcados, leyenda en parte inferior, grid sutil, múltiples puntos de datos simulados, estilo técnico limpio y profesional, sin texto incrustado dentro de elementos gráficos."
+    },
+    "fig6.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas, ejes y marcadores. Gráfico de líneas múltiples: eficiencia (%) versus distancia (km) con dos curvas principales (LEO en azul cobalto, GEO en gris), bandas de sombreado suave para intervalo de confianza 95%, marcadores de datos, leyenda clara en parte inferior, grid sutil, estilo profesional técnico IEEE, sin texto incrustado dentro de la imagen."
+    },
+    "fig7.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y texto conceptual. Diagrama SWOT cuadrante clásico con cuatro bloques claramente delimitados (Fortalezas, Debilidades, Oportunidades, Amenazas), iconos minimalistas simples en cada cuadrante (flechas ascendentes, escudos, bombillas, signos de advertencia), distribución simétrica limpia, estilo profesional técnico IEEE, sin sombras ni gradientes."
+    },
+    "fig8.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas. Diagrama conceptual de resumen: icono central de red de satélites interconectados con haces de energía, flechas circulares indicando extensión de vida útil, bloques laterales con iconos de conclusiones (check), limitaciones (warning) y futuros (arrow forward), distribución limpia y equilibrada, estilo técnico IEEE profesional, sin texto incrustado."
+    }
+}

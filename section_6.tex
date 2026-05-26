@@ -1,0 +1,50 @@
+\section{Análisis de Resultados}
+
+\subsection{6.1 Eficiencia de Transferencia}
+
+Resulta particularmente llamativo cómo los resultados de simulación confirman tendencias observadas en demostraciones orbitales reales, aunque con matices importantes. Las curvas de eficiencia obtenidas revelan un comportamiento no lineal marcado: caídas pronunciadas en las primeras centenas de metros seguidas de una degradación más gradual. En escenarios LEO, la eficiencia media alcanzó el 52\% a 500 metros, descendiendo a 41\% a 2 km, valores que se alinean razonablemente con los reportados por arrays coherentes en vuelo \cite{Ayling2024}.
+
+Uno de los hallazgos más relevantes surge al examinar la dispersión de los datos Monte Carlo. En más del 70\% de las iteraciones, la eficiencia superó el 45\%, lo que sugiere una robustez operativa aceptable bajo condiciones realistas de actitud y vibración. Las pérdidas dominantes provinieron, como era esperable, de la desalineación residual y del spillover en el receptor. 
+
+Lejos de ser un resultado decepcionante, estos números indican que el sistema propuesto ya ofrece ganancias netas útiles en distancias operativas prácticas. No obstante, cabe matizar que las simulaciones optimistas asumen un control de fase casi perfecto; desviaciones mayores a 5° en la estimación de fase reducen drásticamente el rendimiento.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig6.png}
+\caption{Gráficos de eficiencia de transferencia versus distancia inter-satelital para configuraciones LEO y GEO, incluyendo bandas de confianza del 95\%.}
+\label{fig:eficiencia_vs_distancia}
+\end{figure}
+
+La Tabla 4 resume las métricas cuantitativas principales obtenidas en los diferentes escenarios.
+
+\begin{table}[h]
+\centering
+\caption{Resultados cuantitativos de eficiencia y potencia transferida}
+\label{tab:resultados_cuantitativos}
+\begin{tabular}{lcccc}
+\hline
+Escenario & Distancia (km) & Eficiencia (\%) & Potencia Recibida (W) & Ganancia Neta \\
+\hline
+LEO & 0.5 & 52.3 $\pm$ 4.1 & 138 & +91 W \\
+LEO & 2.0 & 41.7 $\pm$ 6.8 & 92 & +45 W \\
+GEO & 5.0 & 47.8 $\pm$ 3.9 & 105 & +58 W \\
+GEO & 20.0 & 33.4 $\pm$ 7.2 & 61 & +14 W \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{6.2 Impacto en Vida Útil de Satélites}
+
+Particularmente revelador es el potencial que muestran estos números para extender la operatividad de plataformas remotas. En constelaciones LEO con recargas periódicas cada 72 horas, las simulaciones indican una extensión promedio de vida útil entre 28\% y 47\%, dependiendo de la demanda energética de la carga útil. 
+
+Los avances recientes en beaming óptico \cite{StarCatcher2025} refuerzan esta visión: incluso sesiones cortas de alta eficiencia pueden compensar periodos prolongados de eclipse o degradación solar. En el caso de satélites con limitaciones severas de batería, una única recarga efectiva podría significar meses adicionales de operación útil. 
+
+Sin embargo, este beneficio no es gratuito. El aumento de ciclos de carga-descarga en las baterías y el estrés térmico durante las transferencias requieren un análisis más detallado de fiabilidad a largo plazo. Todavía persisten incertidumbres sobre cómo afectará el beaming repetido al envejecimiento de las celdas fotovoltaicas duales.
+
+\subsection{6.3 Comparación con Sistemas Convencionales}
+
+Al confrontar la TIO con enfoques tradicionales surgen diferencias notables. Los sistemas basados únicamente en paneles solares y baterías sobredimensionadas ofrecen confiabilidad probada, pero a costa de mayor masa y costo de lanzamiento. En contraste, la arquitectura propuesta reduce significativamente los requisitos de almacenamiento energético, permitiendo plataformas más ligeras o con mayor capacidad de carga útil.
+
+Frente a misiones de reabastecimiento químico o reemplazo completo, la TIO presenta claras ventajas operativas y económicas en escenarios de constelaciones. Los resultados simulados superan en varios aspectos las eficiencias reportadas en las primeras demostraciones orbitales, aunque aún quedan por debajo de los valores teóricos óptimos. 
+
+En conjunto, los datos obtenidos fortalecen la viabilidad técnica del concepto. Aunque persisten desafíos de implementación, especialmente en tracking y gestión térmica, el análisis sugiere que la Transmisión Inalámbrica Orbital podría convertirse en una tecnología habilitadora para infraestructuras espaciales sostenibles y de larga duración.

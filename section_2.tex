@@ -1,0 +1,48 @@
+\section{Antecedentes y Estado del Arte}
+
+\subsection{2.1 Historia de la Transmisión de Potencia Inalámbrica Espacial}
+
+Resulta revelador observar cómo una idea que en su momento parecía sacada de la ciencia ficción ha ido ganando terreno técnico de forma pausada pero constante. Las raíces de la transmisión de potencia inalámbrica para aplicaciones espaciales se remontan a las primeras propuestas de satélites de potencia solar en la década de 1960 y 1970. Sin embargo, fue durante los estudios sistemáticos de la NASA donde se delinearon las opciones reales viables. Particularmente influyente resulta el trabajo de Potter et al. \cite{Potter2008}, que evaluó de manera exhaustiva las alternativas de wireless power transmission para Solar Power Satellites, sentando las bases técnicas que aún hoy guían gran parte de las discusiones.
+
+Aunque aquellos análisis pioneros se centraron principalmente en la transmisión desde el espacio a tierra, establecieron principios fundamentales sobre eficiencia, seguridad y escalabilidad que reaparecen constantemente en el contexto orbital. En muchos casos estudiados, las limitaciones no provenían tanto de la física básica como de los desafíos de ingeniería: tamaño de antenas, alineación precisa y gestión térmica en el vacío. Durante décadas, el campo permaneció en gran medida teórico, con escasas validaciones experimentales más allá de pruebas en tierra o en entornos controlados.
+
+\subsection{2.2 Demostraciones Recientes (MAPLE, Star Catcher)}
+
+Todo cambió de forma notable en los últimos años. Uno de los hitos más significativos ocurrió en 2023 cuando el equipo de Caltech logró, por primera vez, transmitir energía de manera inalámbrica en el espacio a través del experimento MAPLE, parte de la misión Space Solar Power Demonstrator \cite{Caltech2023}. Este logro no solo demostró la viabilidad del concepto, sino que lo hizo bajo condiciones reales orbitales, algo que muchos investigadores considerábamos aún distante.
+
+Más recientemente, los avances en beaming óptico han añadido una capa adicional de optimismo. La iniciativa Star Catcher reportó en 2025 récords prometedores en transmisión láser hacia paneles receptores, orientados específicamente a crear una red de potencia orbital escalable \cite{StarCatcher2025}. Por su parte, el trabajo de Ayling y colaboradores \cite{Ayling2024} presentó arrays flexibles y ligeros coherentes que lograron transferencia efectiva entre plataformas, marcando la primera demostración convincente de WPT inter-satelital con tecnología phased array adaptable.
+
+Estas experiencias tienden a sugerir que la brecha entre teoría y práctica se está cerrando con rapidez. No obstante, cabe matizar que la mayoría de estas demostraciones aún operan a escalas de potencia modestas y distancias relativamente cortas, lejos de los requerimientos de una constelación operativa de gran envergadura.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig2.png}
+\caption{Evolución temporal de las principales demostraciones de transmisión inalámbrica de potencia en entornos espaciales (1968--2025).}
+\label{fig:evolucion_temporal}
+\end{figure}
+
+La Tabla 2 resume las eficiencias reportadas en la literatura reciente para diferentes tecnologías de WPT orbital.
+
+\begin{table}[h]
+\centering
+\caption{Eficiencias reportadas de tecnologías WPT en demostraciones espaciales}
+\label{tab:eficiencias_wpt}
+\begin{tabular}{lcc}
+\hline
+Demostración / Estudio & Tecnología & Eficiencia reportada \\
+\hline
+Potter et al. (2008) & Microondas (MPT) & 45--70\% (teórico) \\
+Caltech MAPLE (2023) & Microondas & $\sim$10--20\% (espacio) \\
+Ayling et al. (2024) & Arrays coherentes & Hasta 45\% (LEO) \\
+Star Catcher (2025) & Láser óptico & 35--55\% (pruebas) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{2.3 Comparación de Tecnologías: Microondas vs Láser}
+
+Al confrontar ambas aproximaciones técnicas surge un panorama rico en compromisos. Los sistemas de microondas destacan por su capacidad para manejar potencias más elevadas y su relativa robustez frente a condiciones atmosféricas o de desalineación leve. Su madurez teórica es superior, aunque el tamaño de las antenas necesarias sigue representando un desafío importante para plataformas pequeñas como CubeSats.
+
+Por otro lado, los sistemas láser ofrecen mayor directividad y potencialmente menores masas de transmisión, lo que los hace atractivos para enlaces inter-satelitales precisos. Sin embargo, presentan mayores exigencias en términos de tracking, conversión fotovoltaica eficiente y consideraciones de seguridad. Lejos de existir un ganador claro, la elección tiende a depender del escenario específico: distancias, potencia requerida y restricciones de masa.
+
+En conjunto, estas tecnologías no compiten necesariamente, sino que podrían complementarse en arquitecturas híbridas. Los avances recientes invitan a repensar las constelaciones satelitales no como entidades aisladas, sino como ecosistemas energéticos interconectados, abriendo posibilidades que hace apenas una década parecían especulativas.

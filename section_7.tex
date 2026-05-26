@@ -1,0 +1,42 @@
+\section{Discusión}
+
+\subsection{7.1 Desafíos Técnicos y de Seguridad}
+
+Uno de los desafíos persistentes que surge al analizar la implementación real de sistemas TIO radica en la enorme precisión requerida para mantener enlaces estables en entornos dinámicos. Aunque las simulaciones arrojan resultados alentadores, la transición a operaciones reales introduce variables difíciles de modelar completamente: vibraciones estructurales, perturbaciones gravitatorias y efectos térmicos cíclicos. 
+
+La misión SSPD-1 de Caltech ofreció lecciones valiosas en este sentido \cite{Caltech2023}. Su demostración MAPLE reveló que incluso con tecnologías avanzadas de beamforming, factores como la degradación de sensores y la variabilidad en la actitud satelital pueden reducir drásticamente el rendimiento esperado. Particularmente llamativo es el hecho de que cuestiones de seguridad —evitar exposición no deseada de haces de alta potencia— exigen protocolos robustos de terminación inmediata del enlace y sistemas de failsafe redundantes.
+
+Lejos de ser detalles menores, estos aspectos de seguridad podrían convertirse en el principal cuello de botella regulatorio. En muchos casos estudiados, cualquier tecnología que implique beaming de energía elevada enfrenta escrutinio intenso por posibles riesgos a otras misiones o, en trayectorias desfavorables, incluso a activos terrestres.
+
+\subsection{7.2 Aspectos Económicos y de Sostenibilidad}
+
+Resulta revelador observar cómo el verdadero valor de la Transmisión Inalámbrica Orbital trasciende las métricas puramente técnicas. Los análisis históricos de viabilidad para sistemas de potencia espacial \cite{Potter2008} ya advertían que el éxito dependería tanto de mejoras en eficiencia como de reducciones drásticas en costos de implementación y lanzamiento. 
+
+En el contexto actual, la TIO ofrece una ruta atractiva hacia la sostenibilidad: al extender la vida útil de satélites existentes, se reduce significativamente la necesidad de lanzamientos frecuentes, disminuyendo tanto la huella de carbono como la generación de basura orbital. Una constelación equipada con nodos de recarga podría operar con plataformas más ligeras, liberando masa valiosa para instrumentación científica o de telecomunicaciones.
+
+No obstante, cabe matizar que los costos iniciales de desarrollo —especialmente en subsistemas de tracking y arrays flexibles— siguen siendo elevados. La rentabilidad aparecerá principalmente en constelaciones grandes y de larga duración, donde el ahorro por satélite multiplicado por decenas o centenas justifique la inversión.
+
+\begin{table}[h]
+\centering
+\caption{Análisis SWOT de la Transmisión Inalámbrica Orbital}
+\label{tab:swot_tio}
+\begin{tabular}{ll}
+\hline
+\textbf{Fortalezas} & \textbf{Debilidades} \\
+\begin{tabular}{@{}l@{}}• Extensión significativa de vida útil \\ • Reducción de masa en baterías \\ • Escalabilidad en constelaciones\end{tabular} & 
+\begin{tabular}{@{}l@{}}• Alta precisión de tracking requerida \\ • Eficiencia aún moderada \\ • Complejidad de integración\end{tabular} \\
+\hline
+\textbf{Oportunidades} & \textbf{Amenazas} \\
+\begin{tabular}{@{}l@{}}• Redes energéticas orbitales \\ • Soporte a misiones remotas \\ • Híbridos con energía solar\end{tabular} & 
+\begin{tabular}{@{}l@{}}• Restricciones regulatorias de beaming \\ • Competencia de tecnologías nucleares \\ • Fallos en entornos extremos\end{tabular} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{7.3 Comparación con Alternativas}
+
+Al confrontar la TIO con otras soluciones emergentes aparece un panorama matizado. Frente a reabastecimiento químico robótico, la aproximación inalámbrica elimina la complejidad mecánica de acoplamiento físico y reduce riesgos de contaminación. Respecto a arrays solares sobredimensionados, ofrece menor masa y mejor rendimiento en periodos de eclipse prolongado. 
+
+Comparada con opciones nucleares de pequeña escala, la TIO presenta ventajas claras en aceptación pública y simplicidad regulatoria, aunque entrega menor densidad energética continua. Cada alternativa tiene su nicho: la TIO brilla especialmente en escenarios de constelaciones cooperativas donde múltiples satélites pueden compartir recursos energéticos.
+
+En última instancia, el camino más prometedor probablemente no sea elegir una única tecnología ganadora, sino desarrollar arquitecturas híbridas que combinen lo mejor de cada enfoque. Los resultados de este trabajo, junto con las lecciones de demostraciones recientes, sugieren que la Transmisión Inalámbrica Orbital está madurando lo suficiente como para pasar de concepto experimental a herramienta operativa en la próxima década de infraestructuras espaciales sostenibles.

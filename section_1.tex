@@ -1,0 +1,43 @@
+\section{Introducción}
+
+\subsection{1.1 Motivación y Problemática}
+
+Resulta particularmente llamativo cómo las constelaciones satelitales modernas enfrentan un cuello de botella persistente que pocos observadores externos llegan a apreciar en su verdadera magnitud. Aunque los paneles solares y baterías han permitido avances notables, la degradación progresiva de los sistemas de generación de energía limita drásticamente la vida útil operativa, especialmente en entornos remotos o de alta demanda. Uno de los desafíos más apremiantes surge al analizar misiones en LEO y GEO: la variabilidad de la exposición solar, el envejecimiento de las celdas fotovoltaicas y la imposibilidad práctica de reabastecimiento convierten a la energía en un recurso finito y crítico.
+
+Lejos de ser un problema marginal, esta limitación impulsa costos de reemplazo elevados y genera cantidades crecientes de basura orbital. Estudios recientes sobre CubeSats y pequeñas plataformas destacan cómo la restricción energética compromete no solo la duración de la misión, sino también la capacidad de mantener enlaces de comunicación estables o sensores activos de forma continua \cite{Gok2023}. 
+
+En este contexto, la Transmisión Inalámbrica Orbital (TIO) emerge como alternativa prometedora. Particularmente reveladores resultan los avances en transferencia de potencia inalámbrica en el espacio. La demostración realizada mediante arrays flexibles y ligeros ha mostrado, por primera vez de manera convincente, la viabilidad técnica de transferir energía entre plataformas en órbita \cite{Ayling2024}. Estos experimentos, derivados de la misión MAPLE, parecen sugerir que eficiencias razonables son alcanzables incluso bajo las rigurosas condiciones del vacío espacial, aunque todavía distan de la madurez operativa plena.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig1.png}
+\caption{Diagrama conceptual de la Transmisión Inalámbrica Orbital (TIO) mostrando enlace de potencia entre dos satélites en formación.}
+\label{fig:diagrama_tio}
+\end{figure}
+
+La Tabla 1 presenta una comparación preliminar entre los principales enfoques de Wireless Power Transfer (WPT) aplicables al entorno espacial.
+
+\begin{table}[h]
+\centering
+\caption{Comparación de métodos de WPT para aplicaciones orbitales}
+\label{tab:comparacion_wpt}
+\begin{tabular}{lccc}
+\hline
+Método & Eficiencia típica & Ventajas & Limitaciones \\
+\hline
+Microondas (MPT) & 40-70\% & Alta potencia, madurez & Tamaño de antenas \\
+Láser óptico & 30-60\% & Alta directividad & Seguridad ocular \\
+Inductivo & <20\% & Simple & Muy corto alcance \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{1.2 Contribuciones del Trabajo}
+
+Aunque los esfuerzos previos han sentado bases importantes, queda espacio considerable para propuestas integradas que aborden simultáneamente la recarga y la escalabilidad en redes. El presente trabajo aporta una arquitectura modular de TIO específicamente orientada a extender la vida útil de satélites en constelaciones remotas. 
+
+La integración de conceptos demostrados en misiones como SSPD-1 de Caltech \cite{Fikes2022} con diseños flexibles recientes permite visualizar sistemas que no requieren modificaciones radicales en los buses satelitales existentes. Esta aproximación, más que una mera transferencia de tecnología, representa un paso hacia infraestructuras energéticas distribuidas en el espacio, donde los satélites dejan de ser entidades aisladas para convertirse en nodos de una red de potencia compartida.
+
+\subsection{1.3 Estructura del Artículo}
+
+El resto del documento se organiza de manera que el lector pueda seguir el razonamiento de forma lógica y progresiva. La Sección 2 examina antecedentes y estado del arte con énfasis en demostraciones orbitales. Posteriormente, la Sección 3 detalla los principios físicos que sustentan la TIO. La arquitectura propuesta aparece en la Sección 4, seguida de la metodología de modelado y simulaciones en la Sección 5. Los resultados y su análisis ocupan la Sección 6, mientras que la Sección 7 discute implicaciones, limitaciones y desafíos abiertos. Finalmente, las conclusiones y líneas de trabajo futuro cierran el documento.

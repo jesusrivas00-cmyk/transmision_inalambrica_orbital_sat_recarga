@@ -1,0 +1,39 @@
+\section{Principios Físicos de la Transmisión Inalámbrica Orbital}
+
+\subsection{3.1 Teoría de Transferencia de Potencia por Microondas}
+
+Resulta particularmente llamativo cómo los fundamentos de la transferencia de potencia por microondas siguen descansando en principios establecidos hace décadas, aunque su aplicación en el vacío orbital exige adaptaciones profundas. Shinohara \cite{Shinohara2023} ha sintetizado de manera magistral los elementos centrales para sistemas de Solar Power Satellites, destacando que la ecuación de Friis adaptada sigue constituyendo la piedra angular del análisis.
+
+En el entorno espacial, donde la atenuación atmosférica desaparece, la ecuación toma una forma más favorable, aunque introduce nuevos retos relacionados con la coherencia del haz y la gestión de la fase. La eficiencia de transmisión se expresa típicamente como:
+
+\begin{equation}
+\eta = \frac{P_r}{P_t} = G_t G_r \left( \frac{\lambda}{4\pi R} \right)^2 \tau
+\label{eq:friis_adaptada}
+\end{equation}
+
+donde \(G_t\) y \(G_r\) representan las ganancias de las antenas transmisora y receptora, \(\lambda\) la longitud de onda, \(R\) la distancia, y \(\tau\) un factor que agrupa pérdidas por desalineación, Spillover y conversión. Particularmente revelador es observar cómo arrays coherentes flexibles logran mantener esta eficiencia en escenarios dinámicos \cite{Ayling2024}.
+
+Uno de los desafíos persistentes surge al analizar el beamforming en órbita. La necesidad de mantener un frente de onda coherente sobre distancias variables obliga a implementar algoritmos de control de fase en tiempo real. En muchos casos estudiados, incluso pequeñas desviaciones angulares generan caídas drásticas en la potencia recibida. No obstante, cabe matizar que los diseños recientes con arrays ligeros han demostrado una robustez mayor de lo anticipado inicialmente.
+
+\subsection{3.2 Sistemas Basados en Láser Óptico}
+
+Pasar de las microondas al régimen óptico implica un cambio radical de paradigma. Los sistemas láser destacan por su capacidad para concentrar energía en haces extremadamente direccionales, lo que reduce significativamente el tamaño de los transmisores y mejora la eficiencia a distancias inter-satelitales. 
+
+Sin embargo, esta directividad extrema exige sistemas de adquisición, tracking y pointing (ATP) de altísima precisión. Una desviación de tan solo micradianes puede resultar en pérdidas catastróficas. Además, la conversión en el receptor —generalmente mediante celdas fotovoltaicas multijuntura optimizadas— introduce pérdidas térmicas y de espectro que deben gestionarse con cuidado en el vacío. Aunque los rendimientos teóricos lucen atractivos, las demostraciones prácticas tienden a mostrar eficiencias más modestas cuando se consideran todos los factores del sistema.
+
+Lejos de ser una solución universal, los láseres parecen particularmente adecuados para enlaces de media distancia y potencias moderadas, donde la precisión de puntería puede garantizarse mediante sensores ópticos y retroreflectores.
+
+\subsection{3.3 Uso de Orbital Angular Momentum en WPT}
+
+Resulta revelador observar cómo una propiedad hasta hace poco considerada principalmente en comunicaciones —el momento angular orbital (OAM)— está encontrando aplicaciones prometedoras en la transferencia de potencia. El uso de modos OAM permite generar haces con estructuras helicoidales que, en principio, ofrecen mayor resiliencia ante ciertas perturbaciones y la posibilidad de multiplexar múltiples canales en una misma frecuencia.
+
+En el contexto de WPT orbital, esta técnica tiende a mejorar la eficiencia de acoplamiento en receptores finitos al concentrar la energía de forma más controlada. No obstante, la generación y detección de modos OAM puros en arrays prácticos sigue representando un desafío técnico importante. La sensibilidad a la desalineación angular es mayor que en modos gaussianos convencionales, lo que obliga a un compromiso entre ganancia teórica y robustez operativa.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig3.png}
+\caption{Diagrama de beamforming coherente para Transmisión Inalámbrica Orbital mostrando array transmisor, frente de onda y receptor con alineación dinámica.}
+\label{fig:beamforming}
+\end{figure}
+
+La integración de OAM con técnicas tradicionales de beamforming, tal como exploran trabajos recientes con arrays flexibles \cite{Ayling2024}, abre la puerta a sistemas híbridos que podrían combinar las ventajas de ambos enfoques. Todavía queda camino por recorrer antes de que estas técnicas alcancen madurez operativa, pero el potencial para mejorar la selectividad y eficiencia en escenarios de múltiples satélites justifica una exploración más profunda.
